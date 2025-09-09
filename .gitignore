@@ -1,0 +1,5 @@
+*.h5/
+*.pk/
+*.pkl/
+train/
+validation/
